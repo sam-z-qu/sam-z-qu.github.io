@@ -17,12 +17,23 @@ nav:
     url: /
   - title: Research
     url: /research/
+  - title: Blog
+    url: /blog/
+
+# Web address of each blog post
+permalink: /blog/:year/:title/
 
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
 exclude:
   - README.md
+
