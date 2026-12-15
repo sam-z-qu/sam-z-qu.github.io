@@ -8,4 +8,4 @@ False positive inflated.
 
 Fitting the same model with Bayesian methods (e.g. `brms` in R) often gets around this. Priors keep the random-effect estimates in a reasonable range so we can often keep the maximal RC even with limited data (ofc the 95% credible intervals might be wider). Still need to check convergence tho (R-hat, divergent transitions).
 
-I say I'd prefer keeping maximal random effects. 
+
