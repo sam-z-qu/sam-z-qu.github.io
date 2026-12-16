@@ -1,5 +1,5 @@
 ---
-title: "Bayesian Statistics for ExSyn"
+title: "Random Thoughts. Bayesian Statistics for ExSyn"
 ---
 
 Linear mixed-effects (LME) models have become a standard stats tool in ExSyn, usually fit with frequentist methods (`lme4` in R), which can fail to converge with maximal random effects when data are limited. So random slopes or intercepts sometimes have to be trimmed. 
